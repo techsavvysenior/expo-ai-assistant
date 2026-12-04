@@ -1,4 +1,17 @@
-# Pocket Assistant: AI chat for iOS, Android and web
+<p align="center">
+  <img src="docs/media/banner.png" alt="Pocket Assistant, a streaming AI chat app for iOS, Android and web" width="100%">
+</p>
+
+<h1 align="center">Pocket Assistant</h1>
+<p align="center"><b>AI chat for iOS, Android and web</b></p>
+
+<p align="center">
+  <a href="https://github.com/techsavvysenior/expo-ai-assistant/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/techsavvysenior/expo-ai-assistant/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Edge%20Functions%20%2B%20RLS-3FCF8E?logo=supabase&logoColor=white">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+</p>
 
 A production-style AI assistant built with **Expo (React Native)**, **Expo Router** and **Supabase**. Replies stream token by token from a **Supabase Edge Function** that keeps the model API key on the server, enforces a per-user daily quota, screens input, and only lets the model *propose* actions that the user confirms.
 
@@ -6,9 +19,28 @@ It runs in **demo mode with zero setup**, so you can try the whole UI in Expo Go
 
 > This is a public sample project by Adil Hussain, written to show how I structure AI features in mobile apps. It is not client work.
 
-| Chats | New chat | Streaming | Tool proposal | Markdown and code | Failure and retry |
-| --- | --- | --- | --- | --- | --- |
-| ![Chats](docs/screenshots/chats-light.png) | ![New chat](docs/screenshots/new-chat-dark.png) | ![Streaming](docs/screenshots/streaming-dark.png) | ![Tool proposal](docs/screenshots/tool-proposal-light.png) | ![Code](docs/screenshots/markdown-code-dark.png) | ![Retry](docs/screenshots/retry-light.png) |
+## See it in action
+
+<table>
+  <tr>
+    <td width="40%" align="center"><img src="docs/media/demo.gif" alt="Tapping a suggested prompt: the reply streams in, the assistant proposes a reminder and the user adds it" width="300"></td>
+    <td>
+
+**Tap a suggestion and watch it work**
+
+1. The reply streams in token by token, with a Stop button while it runs.
+2. The model proposes a reminder instead of creating it.
+3. Nothing is saved until the user taps **Add reminder**.
+
+<sub>Recorded from the web build in demo mode, at real speed.</sub>
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/media/screens.png" alt="Six screens: suggested prompts, streaming with Stop, a reminder to confirm, Markdown and code, an error with Retry, and the chat list with the daily quota" width="100%">
+</p>
 
 ## What it shows
 
